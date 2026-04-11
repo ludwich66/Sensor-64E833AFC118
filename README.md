@@ -11,7 +11,7 @@ Die Hardware:
 * Sensor1:  Lichtsensor MAX44009
 * Sensor2:  DS18x20
 
-Konnectivität:
+Konnektivität:
 * WLAN (local)
 * WLAN OTA 
 * MQTT-Client
